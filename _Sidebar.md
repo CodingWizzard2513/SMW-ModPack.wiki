@@ -2,4 +2,6 @@
 
 ### SMW-ModPack Patcher
 
-### SMW-ModPack Wiki
+### * SMW-ModPack Wiki
+
+* = Most Developed
