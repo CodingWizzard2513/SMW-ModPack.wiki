@@ -29,7 +29,7 @@ And a Super Mario World rom
 
 2. Then, save your rom and close out of lunar magic. 
 
-3. Next, open the "modpack_defs.asm" file in any text editor and configure (Configuration instructions inside). Remember to set "!iRead" to one or the patch won't work. 
+3. Next, open the "modpack_defs.asm" file in any text editor and configure (Configuration instructions here [(Click Here)](https://github.com/CodingWizzard2513/SMW-ModPack/wiki/Configuring-%22modpack_defs.asm%22)). Remember to set "!iRead" to one or the patch won't work. 
 
 4. If you want to use the music mods, also configure the "Important Music Settings" in the same file.
 
