@@ -6,4 +6,4 @@ On the next page, you will find an installation tutorial for SMW-ModPack
 
 Happy Rom-Hacking
 
-([Continue To The Next Page](https://github.com/CodingWizzard2513/SMW-ModPack/wiki/V0.0.1-Beta--Installation-Tutorial))
+([Continue To The Next Page](https://github.com/CodingWizzard2513/SMW-ModPack/wiki/Beta--Installation-Tutorial))
