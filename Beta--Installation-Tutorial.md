@@ -8,7 +8,7 @@ _**Warning:**_ If the following steps are not done correctly, there is a small c
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-SMW ModPack V0.0.1 Beta Hotfix 2([Download](https://github.com/CodingWizzard2513/SMW-ModPack/releases/download/V.0.0.1-Beta-Hotfix-2/SMW.ModPack.V0.0.1BetaHotfix2.zip))
+The Lates Version Of SMW ModPack ([Download](https://github.com/CodingWizzard2513/SMW-ModPack/releases))
 
 Asar V1.81 ([Download](https://dl.smwcentral.net/25953/asar181.zip))
 
