@@ -8,7 +8,7 @@ _**Warning:**_ If the following steps are not done correctly, there is a small c
 
 ---------------------------------------------------------------------------------------------------------------------------------------------
 
-The Lates Version Of SMW ModPack ([Download](https://github.com/CodingWizzard2513/SMW-ModPack/releases))
+The Latest Version Of SMW ModPack ([Download](https://github.com/CodingWizzard2513/SMW-ModPack/releases))
 
 Asar V1.81 ([Download](https://dl.smwcentral.net/25953/asar181.zip))
 
